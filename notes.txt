@@ -890,3 +890,100 @@ Class - 10
     -> NOTE: Work On "loops_tasks.md" file which you can access from GitHub Link 
 
             -> https://github.com/ravi2krishna/py-2623/tree/main/05_control_stmts
+
+
+Class - 11
+==========
+
+    -> Strings are one of the "Most Widely Used Datatype" in any programming language
+
+        -> User Registration / User Login 
+
+            -> username
+            -> password 
+            -> first name 
+            -> last name 
+            -> etc 
+
+        -> NOTE: Most of the inputs we process from web pages of an Application are Strings 
+
+        
+        -> In Python String is a "Sequence Of Characters" used to represent data / text 
+
+            -> Syntax For representing Strings 
+
+                -> Strings can be enclosed in '' or " " or """ """ or ''' '''
+
+                -> Single Line Strings: Use '' or " "
+
+                -> Multi Line Strings: Use """ """ or ''' ''' 
+
+        
+        -> Rules When Defining Strings 
+
+            -> When you use single quote in a string, enclose them in double quotes 
+            -> When you use double quote in a string, enclose them in single quotes 
+            -> When you use both single quote and double quote in a string, 
+            enclose them in triple single / double quotes 
+
+    
+    -> Accessing Strings 
+
+        -> Indexing 
+
+            -> String indexing in Python allows access to "individual characters within a string" 
+            using their "position", known as the "index".
+
+            -> Python uses zero-based indexing, meaning the first character is at index 0, 
+            the second at index 1, and so on.
+
+            -> Syntax 
+
+                -> print(string[index])
+
+            -> Positive Indexing:
+            Starts from the beginning of the string.
+            The index of the first character is 0.
+
+            -> Negative Indexing:
+            Starts from the end of the string.
+            The index of the last character is -1.
+
+            0   1 2  3  4  5
+            p   y t  h  o  n
+            -6 -5 -4 -3 -2 -1    
+
+        -> NOTE: len() function gives number of items in container 
+
+
+        -> Slicing 
+
+            -> String slicing in Python is a method for "extracting a portion" (substring) 
+            from a larger string. It utilizes the slice operator [] with specific 
+            indices to define the desired segment.
+
+        -> Syntax 
+
+            string[start:end:step]
+
+
+        -> Earlier We Used range(start,end,step)
+
+    
+    -> String Concatenation
+
+        -> Joining strings Using "+" Operator 
+
+    -> Formatted String Literals (f-strings)
+
+        -> Using Interpolation {} using f 
+
+    -> String Repetition 
+
+        -> Repeat Strings Using * Operator
+
+    -> String Immutability 
+
+        -> Immutability means cannot be modified or changed
+
+        -> Strings are Immutable in nature, meaning strings cannot be modified 
