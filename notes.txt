@@ -987,3 +987,29 @@ Class - 11
         -> Immutability means cannot be modified or changed
 
         -> Strings are Immutable in nature, meaning strings cannot be modified 
+
+
+
+Class - 12
+==========
+
+    -> String Methods 
+
+        -> String methods in Python are built-in methods that operate on string objects
+        allowing you to perform  
+        
+            -> Manipulations, 
+            
+            -> Transformations, and 
+            
+            -> Validations (checks)
+
+        -> https://docs.python.org/3/library/stdtypes.html#string-methods
+
+        
+        -> NOTE: It is important to note that strings in Python are immutable, 
+        meaning these methods do not modify the original string 
+        but instead return a new string with the applied changes.
+
+        -> NOTE: See How Strings Will Be Used In Real World Applications 
+
