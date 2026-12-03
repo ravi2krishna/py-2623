@@ -1013,3 +1013,94 @@ Class - 12
 
         -> NOTE: See How Strings Will Be Used In Real World Applications 
 
+
+Class - 13
+==========
+
+    -> Simple Data Types 
+
+        -> Can Hold "One Value" in a variable
+
+            -> data = 10 
+            -> data = 10.5 
+            -> data = "hello"
+
+    
+    -> Complex Data Types 
+
+        -> Can Hold "Multiple Values" in a variable
+
+            -> data = 10,20,30,40,50 
+            -> data = 10.5,1.5,1.0  
+            -> data = "hello","hi","hey"
+
+    
+    -> Python Provides Following Classes To Work With Complex Data Types 
+
+        -> List 
+
+        -> Tuple
+
+        -> Dictionary
+
+        -> Set 
+
+
+    -> Lists 
+
+        -> List is a data structure which allows you to "Store Multiple Values"
+        in a single variable, each value is separated with ,
+
+        -> Lists are represented using [] or using "list" class 
+
+    
+    -> Accessing Data In Lists
+
+        -> Like in Strings, we have index concept in lists too 
+
+        -> Index starts from Zero 
+
+        -> Supports Both Positive and Negative Index 
+
+        -> Slicing is same as Strings 
+
+        -> Loops we can Apply 
+
+        -> Operators we can Apply 
+
+        -> Conditionals we can Apply 
+
+        -> Duplicates Allowed 
+
+        -> Insertion Order Is Preserved  
+
+    -> NOTE: We have dir() function, which tells what operations you can perform 
+    on an object 
+
+    
+    -> List Characteristics 
+
+        -> Mutable: Lists are Mutable in nature 
+
+        -> Order: Lists Order Preserved 
+
+        -> Duplicates: List Allows Duplicates 
+
+    
+    -> NOTE: Requirement, Store Multiple Employee PAN ID's 
+
+    -> After 3 Months 
+
+        -> NOTE: New Requirement, Store Multiple Employee PAN ID's 
+        and Make Sure ID's Cannot Be Changed 
+
+        -> Lists Cannot Be Used For Above Requirement 
+
+    -> After 3 Months 
+
+        -> NOTE: New Requirement, Store Multiple Employee PAN ID's 
+        and Make Sure ID's Cannot Be Changed and Allow Only 
+        Unique PAN ID's Only 
+
+        -> Lists Cannot Be Used For Above Requirement 
+    
