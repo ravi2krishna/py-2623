@@ -98,5 +98,31 @@ print(data)
 data = {"c1":"python","c2":"ai","c3":"cloud"}
 print(data)
 
+# Real World Dictionaries
+# https://media.licdn.com/dms/image/v2/D4D12AQGwOUMYbhUu-A/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1682148646113?e=2147483647&v=beta&t=qeCSY5Ktzx2jkeq7suYaSBV_-OS_18P-yuabrIhNWcU
+# https://www.anbowell.com/_astro/guide_to_json.DimYsN86.webp
+# https://www.goanywhere.com/sites/default/files/styles/max_2600x2600/public/2022-08/example_json_file_0.png.webp?itok=nS3qt8dd
+
+# Students Data We Want To Store
+students = {"101":{}, "102":{}, "103":{}}
+
+students = {
+    "101": {
+        "name": "Ravi",
+        "email": "ravi@gmail.com",
+        "courses": ["python","ai","devops"],
+        "courses_fee": (10000,25000,20000)
+    },
+    "102": {
+        "name": "John",
+        "email": "john@gmail.com",
+        "courses": ["java","spring","sql"],
+        "courses_fee": (10000,25000,20000)
+    }
+}
+
+print(type(students))
+print(students)
+
 # Dictionary Operations / Methods
 print(dir(data))
