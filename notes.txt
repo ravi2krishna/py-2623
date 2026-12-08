@@ -1283,3 +1283,19 @@ Class - 15
         -> Tuples            (When To Use)
         -> Dictionaries      (When To Use)
         -> Sets              (When To Use)
+
+
+Class - 16
+==========
+
+    -> CRUD Applications 
+
+        -> CRUD stands for Create, Read, Update, and Delete, the four fundamental,
+        persistent operations for managing data within databases and software applications.
+
+        -> These operations allow users to add new data, view existing data, modify data, and 
+        remove data, forming the "backbone of most web applications" and user interfaces. 
+
+        -> We use CRUD for applications that require persistent storage, such as content management 
+        systems, e-commerce sites, and customer relationship management (CRM) tools. 
+        Examples include online forms, user profile pages, and dashboards for managing records.
