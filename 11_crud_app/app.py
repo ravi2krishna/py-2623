@@ -94,24 +94,126 @@ while True:
         print("=" * 30)
         print("     Updating Student")
         print("=" * 30)
+        
+        student_id = input("Enter ID To Update: ")
+        
+        if student_id in students:
+            new_name = input("Enter New Name: ").title() 
+            students[student_id]["name"] = new_name
+            print("=" * 30)
+            print(f"Student ID {student_id} Updated")
+            print("=" * 30)
+        else:
+            print("=" * 30)
+            print(f"OOPS!!!!!! Student ID {student_id} Doesn't Exist")
+            print("=" * 30)
+            
+        print(students) # After Updating 
     
     elif choice == "3":
         # Delete Student
         print("=" * 30)
         print("     Deleting Student")
         print("=" * 30)
+        
+        student_id = input("Enter ID To Delete: ")
+        
+        if student_id in students:
+            
+            students.pop(student_id) # delete
+            
+            print("=" * 30)
+            print(f"Student ID {student_id} Deleted")
+            print("=" * 30)
+        else:
+            print("=" * 30)
+            print(f"OOPS!!!!!! Student ID {student_id} Doesn't Exist")
+            print("=" * 30)
+        
+        print(students) # After Deleting 
 
     elif choice == "4":
         # Read Student
         print("=" * 30)
         print("     Reading Student")
         print("=" * 30)
+        
+        # {'101': {'name': 'Ravi', 'scores': [90, 80, 70], 'skills': {'ai', 'python', 'sql'}}}
+        
+        student_id = input("Enter ID To Read: ")
+        
+        if student_id in students:
+            
+            data = students[student_id]
+            # data = {'name': 'Ravi', 'scores': [90, 80, 70], 'skills': {'ai', 'python', 'sql'}}}
+            name = data['name']
+            scores = data['scores']
+            
+            # Average Score
+            total_score = 0
+            count_scores = 0
+            for score in scores:
+                total_score += score 
+                count_scores += 1 
+            
+            average_score = total_score / count_scores
+            
+            # Highest Score [90, 80, 70] 
+            high_score = scores[0] 
+            
+            for score in scores:
+                if score > high_score:
+                    high_score = score
+                    
+            # Lowest Score [90, 80, 70] 
+            low_score = scores[0]
+            
+            for score in scores:
+                if score < low_score:
+                    low_score = score
+                    
+            # Skills 
+            skills = data['skills']
+            
+            # Skills Count 
+            skill_count = 0
+            for skill in skills:
+                skill_count += 1
+            
+            # Complete Student Information
+            print("=" * 30) 
+            print("     Student Information")
+            print("=" * 30) 
+            
+            print(f"Student ID: {student_id}")
+            print(f"Student Name: {name}")
+            print(f"All Scores: {scores}")
+            print(f"Average Score: {average_score}")
+            print(f"Highest Score: {high_score}")
+            print(f"Lowest Score: {low_score}")
+            print(f"All Skills: {skills}")
+            print(f"Skills Count: {skill_count}")
+            
+        else:
+            print("=" * 30)
+            print(f"OOPS!!!!!! Student ID {student_id} Doesn't Exist")
+            print("=" * 30)
+        
+        print(students) # After Deleting 
+        
     
     elif choice == "5":
         # Exit Application
         print("=" * 30)
         print("     Exiting Application")
         print("=" * 30)
+        
+        # Display Admin Info 
+        print("=" * 50)
+        print(f"        Admin Contact Number {ADMIN_INFO[0]}")
+        print(f"        Admin Email Address: {ADMIN_INFO[-1]}")
+        print("=" * 50)
+        
         break
     
     else:

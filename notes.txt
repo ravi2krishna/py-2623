@@ -1299,3 +1299,28 @@ Class - 16
         -> We use CRUD for applications that require persistent storage, such as content management 
         systems, e-commerce sites, and customer relationship management (CRM) tools. 
         Examples include online forms, user profile pages, and dashboards for managing records.
+
+
+Class - 17
+==========
+
+    -> CRUD App continued 
+
+    -> NOTE: Build Ecommerce Product Inventory System 
+
+        -> Create Product (product id, product name, product description, product price, product quantity)
+        -> Update Product Price, Product Quantity
+        -> Delete Product 
+        -> Read Product: product name, product description, product price
+        
+        -> Ask User To Purchase Product, if product is available (i.e Product Quantity above 0)
+        let the user purchase it, then decrease Product Quantity by 1 
+        
+        -> Get Report: List Of All Products 
+        -> Get Report: Total Products Value (3 products) 
+
+            -> p1 - price is 100 - available Quantity is 3 -> 300
+            -> p2 - price is 200 - available Quantity is 5 -> 1000
+            -> p3 - price is 100 - available Quantity is 5 -> 500
+
+            -> Total Products Value - 1800
