@@ -142,3 +142,111 @@ print("=" * 50)
 employee_info(emp_location="Pune",emp_name="John",emp_email="john@gmail.com",org_name="TCS")
 
 print("=" * 50)
+
+# Without Arbitrary Positional Arguments
+def add_numbers_one(n1):
+    print(n1)
+    
+def add_numbers_two(n1,n2):
+    print(n1+n2)
+
+def add_numbers_three(n1,n2,n3):
+    print(n1+n2+n3)
+    
+add_numbers_one(10)
+add_numbers_two(10,20)
+add_numbers_three(10,20,30)
+
+# add_numbers_five(10,20,30,40,50)
+# add_numbers_ten(10,20,30,40,50,.....,100)
+
+print("=" * 50)
+
+# With Arbitrary Positional Arguments
+def add_numbers(*numbers):
+    print(numbers) 
+
+add_numbers(10,20)
+add_numbers(10,20,30)
+add_numbers(10,20,30,40,50,60,70,80,90,100)
+
+print("=" * 50)
+
+def add_numbers(*numbers):
+    total_sum = 0
+    for num in numbers:
+        total_sum += num
+    print(f"Total Sum Is {total_sum}")
+
+add_numbers(10,20)
+add_numbers(10,20,30)
+add_numbers(10,20,30,40,50,60,70,80,90,100)
+
+def profile(*info):
+    print(info)
+    
+profile("ravi")
+profile("ravi","krishna")
+
+print("=" * 50)
+
+# Arbitrary Keyword Arguments
+def profile(**info):
+    print(info)
+    
+profile(first_name="Ravi")
+print("=" * 50)
+
+profile(first_name="Ravi",last_name="Krishna",email="ravi@gmail.com")
+print("=" * 50)
+
+# Without return 
+def add(a,b):
+    a + b 
+    
+add(10,20)
+
+print(add(10,20))
+
+# With return
+def add(a,b):
+   return a + b 
+    
+add(10,20)
+
+print(add(10,20))
+
+# # Problem Statement 
+# def add(a,b):
+#     print(a+b)
+    
+# # Function Composition
+# def sub(c,d,e): # add c & d then minus e => c + d - e
+#     print(add(c,d) - e) # None - 5
+
+# sub(3,4,5) # 7 - 5 = 2 # TypeError: unsupported operand type(s) for -: 'NoneType' and 'int'
+
+# Problem Solution 
+def add(a,b):
+    return a+b
+    
+# Function Composition
+def sub(c,d,e): # add c & d then minus e => c + d - e
+    print(add(c,d) - e) # 7 - 5
+
+sub(3,4,5)
+
+print("=" * 50)
+
+# If you use return, make sure it's the last part of statement to be executed
+def add(a,b):
+    print("Calculation Started")
+    return a + b
+    print("Calculation Completed") # Code is structurally unreachable
+
+print(add(10,20))
+
+print("=" * 20)
+
+
+
