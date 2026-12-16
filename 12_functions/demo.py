@@ -248,5 +248,70 @@ print(add(10,20))
 
 print("=" * 20)
 
+# Without Lambda Functions 
+def add(a,b):
+    return a + b 
+print(add(10,20))
+
+# With Lambda Functions 
+# lambda arguments:expression
+lambda a,b:a + b
+# print((lambda_function)(arguments)) # IILE
+
+print((lambda a,b:a + b)(100,200))
+
+# Without Lambda 
+def is_even_num(num):
+    if num % 2 == 0:
+        return True 
+    else:
+        return False 
+        
+print(is_even_num(11))
+print(is_even_num(10))
+
+# With Lambda Functions 
+# lambda arguments:expression
+lambda num:num % 2 == 0
+# print((lambda_function)(arguments)) # IILE
+
+print((lambda num:num % 2 == 0)(12))
+print((lambda num:num % 2 == 0)(13))
+
+# Write a script/program to take a list of numbers and 
+# return the square of list of numbers
+# [1,2,3,4,5]   ==>    [1,4,9,16,25]
+def square_list(numbers):
+    squared_list = []
+    for num in numbers:
+        squared_list.append(num * num)
+    return squared_list
+print(square_list([1,2,3,4,5]))
+        
+# With Higher Order Function map()
+# Write a script/program to take a list of numbers and 
+# return the square of list of numbers
+# [1,2,3,4,5]   ==>    [1,4,9,16,25]
+# map(function,Iterable) 
+map((lambda num:num * num),[1,2,3,4,5]) 
+print(map((lambda num:num * num),[1,2,3,4,5]))
+print(list(map((lambda num:num * num),[1,2,3,4,5]))) # One Liner 
 
 
+# Write a script/program to take a list of numbers and return the even list of numbers 
+# [1,2,3,4,5,6,7,8,9,10]    ==>     [2,4,6,8,10]
+def even_list(numbers):
+    evened_list = []
+    for num in numbers:
+        if num % 2 == 0:
+            evened_list.append(num)
+    return evened_list
+print(even_list([1,2,3,4,5,6,7,8,9,10]))
+
+# With Higher Order Function filter()
+# Write a script/program to take a list of numbers and return the even list of numbers 
+# [1,2,3,4,5,6,7,8,9,10]    ==>     [2,4,6,8,10]
+# filter(function,Iterable)
+filter((lambda num:num%2==0),[1,2,3,4,5,6,7,8,9,10])
+print(filter((lambda num:num%2==0),[1,2,3,4,5,6,7,8,9,10]))
+print(list(filter((lambda num:num%2==0),[1,2,3,4,5,6,7,8,9,10])))
