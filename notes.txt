@@ -1575,3 +1575,15 @@ Class - 20
         -> NOTE: Just Like Using For Loop and Conditionals With Standard Functions  
 
         -> NOTE: Used Widely In Data Extractions 
+
+
+Class - 21
+==========
+
+    -> Implement CRUD Application Using Functional Style(11_crud_app)
+
+        -> Additionally Implement "Search Student By Skills" - Use Lambda 
+        and HIgher Order Functions Too 
+
+    -> Also Implement The Ecommerce Inventory Application Using 
+    Functional Style Too 
