@@ -1587,3 +1587,152 @@ Class - 21
 
     -> Also Implement The Ecommerce Inventory Application Using 
     Functional Style Too 
+
+
+Class - 22
+==========
+
+    -> Modules 
+
+        -> A Module is a "Simple Python File" which contains python definitions 
+
+            -> variables 
+            -> functions 
+            -> classes 
+            -> etc 
+
+        -> NOTE: Reusability In Terms Of "Files", We Go For "Modules"
+
+        -> Syntax 
+
+            -> import module (imports complete module i.e loading all functionalities in module)
+
+            -> from module import specific_functionality (imports only what you need) # Recommended
+
+    
+    -> Types Of Modules 
+
+            -> Inbuilt Modules 
+
+                -> Provided as part of Standard Python Library 
+
+                -> math module provides access to common mathematical functions and constants
+
+                -> Python Inbuilt Modules - https://docs.python.org/3/py-modindex.html
+
+            -> User Defined Modules 
+
+                -> Created By Developers For Custom Requirements 
+                
+                -> NOTE: Here module name is nothing but file name 
+
+                -> Requirement: User/Customer needs arithmetic operations and profile related information
+
+            -> External Modules 
+
+                -> Provided By 3rd Party Vendors 
+
+                    -> https://pypi.org/
+
+                -> The Python Package Index (PyPI) is a repository of software for the Python programming language.
+
+                -> PyPI helps you find and install software developed and shared by the Python community. 
+            
+                -> NOTE: To work with External Modules, we need pip 
+
+    
+    -> Reusability
+
+        -> A Block Of Code - functions (call with function_name)
+
+        -> A File Of Code - modules (call with file_name)
+
+        -> A Folder Of Code - packages (call with folder_name)
+
+    
+    -> Packages 
+
+        -> A Folder With "Multiple Modules" (Multiple Python Files)
+
+        -> A Package contains special file named as __init__.py 
+
+        -> __init__.py can be empty, but generally we keep 
+        startup information or startup data configuration
+
+        -> In Order To Use Package, use the name of the folder 
+
+        -> Syntax 
+
+            from package_name import module 
+
+            from package_name.module_name import function_name 
+
+    
+    -> File Management With Python 
+
+        -> After Executing 12_functions/app.py 
+        We Can Confirm Data Is Being Stored "Temporarily" 
+
+        -> All The Programs We Wrote So Far, We Were Dealing With 
+        Non-Persistent Storage (RAM / MEMORY)
+
+            -> Non-Persistent Storage Is "Temporary" 
+
+        -> Now The Requirement Is To Work With "Persistent" Storage
+
+            -> Persistent Storage Is "Permanent" (Hard Disk) 
+
+    
+    -> CRUD Operations w.r.t Files 
+
+        -> CRUD 
+
+            -> C - Create File
+
+            -> R - Read From File
+
+            -> U - Update To File
+
+            -> D - Delete File
+
+
+        -> To Work With Any Type Of File, Python has provided 
+
+            -> open() function
+
+                -> The built-in open() function in Python is used to open a file on your system 
+                and return a corresponding file object, serving as the foundation for 
+                all file input/output (I/O) operations.
+
+                -> File Opening Modes
+
+                    'r' - Read - Opens a file for reading - Raises FileNotFoundError if missing.
+                    'w' - Write - Creates a file or overwrites it if it already exists.
+                    'a' - Append - Appends data to the end of the file. Creates it if missing.
+                    'x' - Create - Creates a new file. Raises FileExistsError if it exists.
+                    'b' - Binary - Opens the file in binary mode (e.g., images, PDFs) instead of text.
+                    etc 
+        
+        
+        -> Syntax - 1 
+
+            file = open("file_path","mode")
+
+            file = open("file.txt","r")
+
+            -> NOTE: We Need To Explicitly Close Files After Performing Operations 
+
+        
+        -> Syntax - 2 (Recommended)
+
+            with open("file_path","mode") as alias_name:
+                statements 
+
+            with open("file.txt","r") as file_data:
+                statements 
+
+            -> NOTE: We Don't Need To Explicitly Close Files After Operations Performed,
+            This Approach Auto Closes Files (Implicit Close)
+
+            
+
